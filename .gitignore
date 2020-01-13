@@ -2,3 +2,5 @@
 **/*.rs.bk
 backups/
 dist-*/
+config.bat
+node_modules
